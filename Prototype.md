@@ -1,4 +1,4 @@
-# WireFrame
+# Prototype
     
 ## 여행관리 - 메인 페이지
 <img src="https://cdn.discordapp.com/attachments/902189451223138325/913402947822559242/4.jpeg" alt="메인 페이지" />
