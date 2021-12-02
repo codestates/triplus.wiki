@@ -9,7 +9,6 @@
 7. styled-components
 8. socket.io-client
 9. react-router-dom
-10. day-fns
 
 # Back-End
 
