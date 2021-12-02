@@ -20,7 +20,7 @@
 6. sequelize
 7. nodemailer
 8. jwt
-9. bycrpty
+9. bycrpt
 11. day-fns
 
 # Depoly
