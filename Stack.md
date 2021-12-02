@@ -7,10 +7,9 @@
 5. redux-thunk
 6. axios
 7. styled-components
-8. pwa
-9. socket.io
-10. react-router-dom
-11. day-fns
+8. socket.io-client
+9. react-router-dom
+10. day-fns
 
 # Back-End
 
