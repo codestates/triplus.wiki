@@ -136,17 +136,15 @@
           <li>
             Basic
             <ul>
-              <li>contribution1</li>
-              <li>contribution2</li>
-              <li>contribution3</li>
+              <li>Database Schema 작성</li>
+              <li>System Architecture 작성</li>
             <ul>
           </li>
           <li>
             Back
             <ul>
-              <li>contribution1</li>
-              <li>contribution2</li>
-              <li>contribution3</li>
+              <li>지도 페이지, 여행관리 페이지, 채팅페이지, 마이 페이지에 필요한 REST API 구현</li>
+              <li>Multer와 AWS-SDK를 이용해 AWS S3에 파일 업로드 구현</li>
             <ul>
           </li>
         </ul>
